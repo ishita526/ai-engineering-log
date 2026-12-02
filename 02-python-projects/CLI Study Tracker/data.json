@@ -1,0 +1,35 @@
+{
+    "subjects": [
+        "dsa",
+        "dm",
+        "daa"
+    ],
+    "tasks": {
+        "dsa": [
+            {
+                "task": "hefuihf",
+                "status": "Pending"
+            },
+            {
+                "task": "rhuifhh",
+                "status": "Completed"
+            },
+            {
+                "task": "hriuhdj",
+                "status": "Pending"
+            }
+        ],
+        "dm": [
+            {
+                "task": "riufhidfh",
+                "status": "Pending"
+            }
+        ],
+        "daa": [
+            {
+                "task": "ruihrjh",
+                "status": "Pending"
+            }
+        ]
+    }
+}
